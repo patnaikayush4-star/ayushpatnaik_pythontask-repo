@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Weather Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+    <header id="navbar" class="fixed-nav">
+        <div class="nav-content">
+            <span class="logo">Weather App</span>
+            <button class="hamburger-menu" aria-label="Toggle navigation">
+                <i class="fa fa-bars"></i>
+            </button>
+            <nav id="nav-links">
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#search">Search</a></li>
+                    <li><a href="#weather-details">Details</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><button id="login-btn">Login</button></li>
+                    <li><button id="signup-btn">Signup</button></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="home" class="section-content hero">
+            <h1>Welcome to the Weather Dashboard</h1>
+            <p>Get real-time weather information and forecasts for any city.</p>
+        </section>
+
+        <section id="search" class="section-content dark">
+            <h2>Find Your City's Weather</h2>
+            <div id="search-container">
+                <input type="text" id="city-input" placeholder="Enter a city name (e.g., London, Mumbai)">
+                <button id="fetch-weather-btn">Get Weather</button>
+            </div>
+            <p id="error-message" class="error-text"></p>
+        </section>
+
+        <section id="weather-details" class="section-content">
+            <h2>Current Weather</h2>
+            <div id="weather-results" class="weather-box">
+                <p>Enter a city above to see details.</p>
+            </div>
+        </section>
+
+        <div id="auth-modal" class="modal">
+            <div class="modal-content">
+                <span class="close-btn">&times;</span>
+                <div id="login-form">
+                    <h3>Login</h3>
+                    </div>
+                <div id="signup-form" style="display:none;">
+                    <h3>Sign Up</h3>
+                    </div>
+            </div>
+        </div>
+
+        <section id="about" class="section-content dark">
+            <h2>About This Application</h2>
+            <img src="weather_icon.png" alt="Weather and Tech Icon" class="about-image">
+            <p>This dashboard is a learning project built to demonstrate proficiency in HTML structure, CSS design principles (especially responsiveness and smooth scrolling), and JavaScript logic (DOM manipulation and API fetching).</p>
+            <p>It helps users quickly access comprehensive weather details using a modern, interactive interface.</p>
+        </section>
+    </main>
+
+    <footer id="footer">
+        <div class="footer-links">
+            <a href="https://github.com/yourprofile" target="_blank"><i class="fab fa-github"></i> GitHub</a>
+            <a href="https://linkedin.com/in/yourprofile" target="_blank"><i class="fab fa-linkedin"></i> LinkedIn</a>
+            |
+            <a href="#" target="_blank">Terms & Conditions</a>
+            <a href="#" target="_blank">Privacy Policy</a>
+        </div>
+        <p>&copy; 2023 Weather Dashboard Project. All rights reserved.</p>
+        <button id="back-to-top" title="Go to top">Top</button>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
